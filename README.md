@@ -35,8 +35,8 @@ The website also includes a separate admin panel to manage properties, users and
 ## Project Structure
 - frontend — Website design and user interface
 - backend — APIs, authentication and server-side functionality
-- database — Database structure and sample data (pending upload)
+- database – Database structure and sample data
 
 ## Project Status
-The frontend and backend are complete. Database setup files and installation instructions will be added after testing.
+The frontend, backend and database files are available in this repository. The database setup has been tested using PostgreSQL 15.
 This project is built for learning and portfolio purposes. Property listings and customer records used in the demonstration are sample data.
